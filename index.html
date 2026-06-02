@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pão Pra Tudo - Padaria</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <img src="images/Logo.jpg" alt="Logo Padaria Pão Pra Tudo">
+        <h1>Padaria Pão Pra Tudo: Do café da manhã ao jantar</h1>
+    </header>
+
+    <main>
+        <h2>Produtos</h2>
+
+        <div class="carrossel-container">
+            <button class="seta esquerda" onclick="moverCarrossel(-1)">
+                &#10094;
+            </button>
+
+            <div class="produtos" id="produtos">
+                <section>
+                    <img src="images/cafe.jpg" alt="Café">
+                    <strong>Café expresso</strong>
+                    <p>R$7,00 (copo)</p>
+                    <button onclick="fazerPedido('Café Expresso', 7.0)">Adicionar produto</button>
+                </section>
+
+                <section>
+                    <img src="images/pao_frances.jpg" alt="Pão francês">
+                    <strong>Pão Francês</strong>
+                    <p>R$9,00 (kg)</p>
+                    <button onclick="fazerPedido('Pão Francês', 9.0)">Adicionar produto</button>
+                </section>
+
+                <section>
+                    <img src="images/broa.jpg" alt="Broa de fubá">
+                    <strong>Broa de fubá</strong>
+                    <p>R$5,50 (cada)</p>
+                    <button onclick="fazerPedido('Broa de fubá', 5.5)">Adicionar produto</button>
+                </section>
+
+                <section>
+                    <img src="images/croissant.jpg" alt="Croissant">
+                    <strong>Croissant</strong>
+                    <p>R$8,00 (cada)</p>
+                    <button onclick="fazerPedido('Croissant', 8.0)">Adicionar produto</button>
+                </section>
+
+                <section>
+                    <img src="images/sonho.jpg" alt="Sonho de doce de leite">
+                    <strong>Sonho</strong>
+                    <p>R$7,00 (cada)</p>
+                    <button onclick="fazerPedido('Sonho', 7.0)">Adicionar produto</button>
+                </section>
+
+                <section>
+                    <img src="images/coxinha.jpg" alt="Coxinha">
+                    <strong>Coxinha de frango</strong>
+                    <p>R$5,00 (cada)</p>
+                    <button onclick="fazerPedido('Coxinha de frango', 5.0)">Adicionar produto</button>
+                </section>
+
+                <section>
+                    <img src="images/bolo.jpg" alt="Bolo">
+                    <strong>Bolo de fubá</strong>
+                    <p>R$15,00 (cada)</p>
+                    <button onclick="fazerPedido('Bolo de fubá', 15.0)">Adicionar produto</button>
+                </section>
+
+                <section>
+                    <img src="images/pao_de_queijo.jpg" alt="Pão de queijo">
+                    <strong>Pão de queijo</strong>
+                    <p>R$3,00 (cada)</p>
+                    <button onclick="fazerPedido('Pão de queijo', 3.0)">Adicionar produto</button>
+                </section>
+
+                <section>
+                    <img src="images/misto.jpg" alt="Misto quente">
+                    <strong>Misto quente</strong>
+                    <p>R$8,00 (cada)</p>
+                    <button onclick="fazerPedido('Misto quente', 8.0)">Adicionar produto</button>
+                </section>
+
+                <section>
+                    <img src="images/torta.jpg" alt="Torta">
+                    <strong>Torta de frango</strong>
+                    <p>R$14,00 (fatia)</p>
+                    <button onclick="fazerPedido('Torta de frango', 14.0)">Adicionar produto</button>
+                </section>
+            </div>
+
+            <button class="seta direita" onclick="moverCarrossel(1)">
+                &#10095;
+            </button>
+        </div>
+
+        <hr>
+        <p class="final">Pedidos: <span id="contador">0</span></p>
+        <p class="final">Faturamento: R$ <span id="faturamento">0</span></p>
+    </main>
+
+    <footer>
+        <p>CNPJ xxxxxxxxxxxxxxxxxxxx-xxx</p>
+        <p>© 2003 - 2025. Do café da manhã ao jantar, Pão Pra Tudo.</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>

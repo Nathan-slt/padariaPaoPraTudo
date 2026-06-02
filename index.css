@@ -1,0 +1,153 @@
+* {
+    font-family: "Merriweather", serif;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f5f5f5;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 10rem 1fr 10rem;
+    align-items: center;
+    background-color: #F1E2C7;
+    padding: 2px;
+}
+
+header img {
+    width: 10rem;
+    height: auto;
+}
+
+header h1 {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+    margin: 30px 20px 10px;
+}
+
+.carrossel-container {
+    position: relative;
+    width: 100%;
+}
+
+.produtos {
+    display: flex;
+    gap: 20px;
+    overflow: hidden;
+    scroll-behavior: smooth;
+    padding: 20px 70px;
+    scrollbar-width: none;
+}
+
+.produtos::-webkit-scrollbar {
+    display: none;
+}
+
+.produtos section {
+    width: 220px;
+    min-width: 220px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+
+.produtos section:hover { 
+    transition: transform 0.35s ease-in-out;
+    transform: scale(1.03);
+    box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.3);
+}
+
+.produtos img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.produtos strong {
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+
+.produtos p {
+    font-size: 1.1rem;
+}
+
+.produtos button {
+    margin-top: auto;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    background-color: #c39248;
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.produtos button:hover {
+    background-color: #9c763d;
+}
+
+.seta {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 70px;
+    border: none;
+    background: rgba(0, 0, 0, 0.3);
+    color: white;
+    font-size: 3rem;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 10;
+}
+
+.carrossel-container:hover .seta {
+    opacity: 0.35;
+    transition: 0.3s;
+}
+
+.esquerda {
+    left: 0;
+}
+
+.direita {
+    right: 0;
+}
+
+.seta:hover {
+    background: rgba(0, 0, 0, 0.7);
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background-color: #9c763d;
+}
+
+.final {
+    text-align: center;
+}
+
+footer {
+    margin-top: auto;
+    background-color: #E2C5A1;
+    text-align: center;
+}
